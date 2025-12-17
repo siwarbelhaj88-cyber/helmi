@@ -1,4 +1,4 @@
-package net.thevpc.samples.springnuts;
+/** package net.thevpc.samples.springnuts;
 
 import net.thevpc.nuts.app.NAppDefinition;
 import net.thevpc.nuts.app.NAppRunner;
@@ -32,5 +32,23 @@ public class SpringNutsApplication  {
                 workspace.getArch(),
                 workspace.getDesktopEnvironment()
         ));
+    }
+}
+**/
+package net.thevpc.samples.springnuts;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.ComponentScan;
+
+@SpringBootApplication
+@ComponentScan(basePackages = {
+        "net.thevpc.samples.springnuts.core",
+        "net.thevpc.samples.springnuts.modulea",
+        "net.thevpc.samples.springnuts.helm"
+})
+public class SpringNutsApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(SpringNutsApplication.class, args);
     }
 }
