@@ -1,0 +1,10 @@
+/home/siwar/sample-spring-nuts/modules/module-helm/src/main/java/net/thevpc/samples/springnuts/helm/service/api/DeploymentService.java
+/home/siwar/sample-spring-nuts/modules/module-helm/src/main/java/net/thevpc/samples/springnuts/helm/ws/rest/HelmController.java
+/home/siwar/sample-spring-nuts/modules/module-helm/src/main/java/net/thevpc/samples/springnuts/helm/config/HelmConfig.java
+/home/siwar/sample-spring-nuts/modules/module-helm/src/main/java/net/thevpc/samples/springnuts/helm/service/impl/SimpleHealthServiceImpl.java
+/home/siwar/sample-spring-nuts/modules/module-helm/src/main/java/net/thevpc/samples/springnuts/helm/service/impl/SimpleDeploymentServiceImpl.java
+/home/siwar/sample-spring-nuts/modules/module-helm/src/main/java/net/thevpc/samples/springnuts/helm/model/HelmResponse.java
+/home/siwar/sample-spring-nuts/modules/module-helm/src/main/java/net/thevpc/samples/springnuts/helm/service/api/HealthService.java
+/home/siwar/sample-spring-nuts/modules/module-helm/src/main/java/net/thevpc/samples/springnuts/helm/ModuleHelmApplication.java
+/home/siwar/sample-spring-nuts/modules/module-helm/src/main/java/net/thevpc/samples/springnuts/helm/config/HelmProperties.java
+/home/siwar/sample-spring-nuts/modules/module-helm/src/main/java/net/thevpc/samples/springnuts/helm/ws/rest/HelmHealthController.java

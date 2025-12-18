@@ -1,0 +1,10 @@
+net/thevpc/samples/springnuts/helm/service/api/DeploymentService.class
+net/thevpc/samples/springnuts/helm/ModuleHelmApplication.class
+net/thevpc/samples/springnuts/helm/ws/rest/HelmHealthController.class
+net/thevpc/samples/springnuts/helm/model/HelmResponse.class
+net/thevpc/samples/springnuts/helm/service/api/HealthService.class
+net/thevpc/samples/springnuts/helm/config/HelmProperties.class
+net/thevpc/samples/springnuts/helm/service/impl/SimpleDeploymentServiceImpl.class
+net/thevpc/samples/springnuts/helm/service/impl/SimpleHealthServiceImpl.class
+net/thevpc/samples/springnuts/helm/ws/rest/HelmController.class
+net/thevpc/samples/springnuts/helm/config/HelmConfig.class
